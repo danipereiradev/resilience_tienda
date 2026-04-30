@@ -1,0 +1,36 @@
+<?php get_header(); ?>
+
+<main>
+    <section class="hero">
+        <div class="hero__content">
+        <h1 class="hero__title">Diseñado para rendir. Hecho para destacar.</h1>
+            <p class="hero__text">Equipación de ciclismo personalizada con materiales técnicos de alto rendimiento y diseño premium.
+            </p>
+            <a href="#" class="hero__button">Ir a tienda</a>
+        </div>
+        <div class="hero__image">
+            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/resilience-modelo-hero.png" alt="Ciclista Resilience">
+        </div>
+    </section>
+    <div class="spacer"></div>
+    <section class="new-products">
+        <h2 class="new-products__title">Nuestras novedades</h2>
+    </section>
+    <div class="spacer"></div>
+    <section class="featured-products">
+        <h2 class="featured-products__title">Nuestros destacados</h2>
+    </section>
+    <div class="spacer"></div>
+    <section class="categories">
+    <h2 class="categories__title">Buscar por categorias</h2>
+    <div class="categories__grid">
+        <div>Categoria 1</div>
+        <div>Categoria 2</div>
+        <div>Categoria 3</div>
+        <div>Categoria 4</div>
+    </div>
+    </section>
+    <section class="reviews">CUSTOMER REVIEWS SECTION</section>
+</main>
+
+<?php get_footer(); ?>
