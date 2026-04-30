@@ -24,12 +24,13 @@
     <section class="categories">
     <h2 class="categories__title">Buscar por categorias</h2>
     <div class="categories__grid">
-        <div>Categoria 1</div>
-        <div>Categoria 2</div>
-        <div>Categoria 3</div>
-        <div>Categoria 4</div>
+        <div class="categories__grid__item item1">Categoria 1</div>
+        <div class="categories__grid__item item2">Categoria 2</div>
+        <div class="categories__grid__item item3">Categoria 3</div>
+        <div class="categories__grid__item item4">Categoria 4</div>
     </div>
     </section>
+    <div class="spacer"></div>
     <section class="reviews">CUSTOMER REVIEWS SECTION</section>
 </main>
 
