@@ -49,4 +49,12 @@ function resilience_child_enqueue_assets() {
 }
 add_action('wp_enqueue_scripts', 'resilience_child_enqueue_assets');
 
+function resilience_enable_classic_menus() {
+    add_theme_support('menus');
+
+    register_nav_menus([
+        'main-menu' => 'Menú principal',
+    ]);
+}
+add_action('after_setup_theme', 'resilience_enable_classic_menus');
 
