@@ -33,19 +33,30 @@ add_action( 'wp_enqueue_scripts', 'child_theme_configurator_css', 10 );
 
 function resilience_child_enqueue_assets() {
     wp_enqueue_style(
+        'resilience-fonts',
+        'https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap',
+        [],
+        null
+    );
+
+    wp_enqueue_style(
         'resilience-main-css',
         get_stylesheet_directory_uri() . '/assets/css/main.css',
-        [],
+        [ 'resilience-fonts', 'chld_thm_cfg_child' ],
         filemtime(get_stylesheet_directory() . '/assets/css/main.css')
     );
 
+    $main_js_path = get_stylesheet_directory() . '/assets/js/main.js';
+
+if ( file_exists( $main_js_path ) ) {
     wp_enqueue_script(
         'resilience-main-js',
         get_stylesheet_directory_uri() . '/assets/js/main.js',
         [],
-        filemtime(get_stylesheet_directory() . '/assets/js/main.js'),
+        filemtime( $main_js_path ),
         true
     );
+}
 }
 add_action('wp_enqueue_scripts', 'resilience_child_enqueue_assets');
 

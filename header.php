@@ -19,7 +19,7 @@
    </p>
    
   </div>
-
+<div class="container">
   <div class="header__nav">
 
   <div class="header__logo">
@@ -55,5 +55,5 @@ if ($menu_items) : ?>
     </div>
 
   </div>
-
+  </div>
 </header>
